@@ -4,6 +4,7 @@
 
 ## Enhancement
 
+* `User` security: use `null` for empty `passwordhash`.
 * Add jacoco coverage for sonar and gitlab
 * Maven: surefire `argLine` is now configured as `@{argLine}` with an empty `argLine` property by default, so that the jacoco
   java-agent (`prepare-agent`) is always passed to the test JVM. **Projects that override surefire `<argLine>` in plugin
