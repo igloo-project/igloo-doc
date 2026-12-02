@@ -12,7 +12,8 @@
   agent is dropped.
 * migration java.util.Optional in Renderer class
 * The igloo.<lib>.version properties are available to any child project
-* IDatePattern is now serializable
+* `IDatePattern` is now serializable
+* `AbstractTask` not serializable anymore
 
 ## Bugfix
 * Special characters are allowed again in properties files. Unicode characters are still decoded correctly, so nothing needs to be done.
