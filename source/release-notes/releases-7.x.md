@@ -1,5 +1,11 @@
 # Releases 7.x
 
+# 7.11.0 (TBD)
+
+## Dependencies
+
+* google-java-format: 1.36.1 -> 2.0.0
+
 # 7.10.0 (TBD)
 
 ## Enhancement
