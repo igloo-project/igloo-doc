@@ -20,9 +20,38 @@
 * The igloo.<lib>.version properties are available to any child project
 * `IDatePattern` is now serializable
 * `AbstractTask` not serializable anymore
+* Migration to `java.util.Optional` of `FieldPath` (igloo-commons) and `IHistoryValueService.matches`
+* Maven: `wagon-ssh-external` and `maven-toolchains-plugin` versions are managed
+* npm: `package-lock.json` is versioned and dependencies are installed with `npm ci` (plugins-npm). **Projects using
+  plugins-npm must commit their `package-lock.json`**.
+* igloojs: JavaScript tests migrated from Karma to Vitest, run by `mvn test`
+* igloo-vue-datepicker: the datepicker is rendered inside its Wicket host instead of mounting a Vue app on each Ajax refresh
+  (see the module `README.md`)
+  * `getVModel`, `getVModelVarName`, `getVueOnChangeVarName`, `vif` and `velse` are removed: use `getJsModelValue` /
+    `getJsSetModelValue`
+  * only the `fr` and `en-US` date-fns locales are bundled, others must be registered with `vueInit.registerLocale`
+  * new `slots` option and `putUnsupportedProps` for the VueDatePicker props without option
 
 ## Bugfix
 * Special characters are allowed again in properties files. Unicode characters are still decoded correctly, so nothing needs to be done.
+* igloo-component-bootstrap: JS strings in inline scripts are escaped safely (backslash, line breaks, `</script>`...)
+* igloo-vue-datepicker: the input is parsed with the field format; empty and incomplete ranges are handled consistently
+
+## Dependencies
+
+* npm dependencies of the JS modules updated, unused ones removed
+* spring: 7.0.9 -> 7.0.11
+* spring-boot / spring-boot-maven-plugin: 4.1.1 -> 4.1.3
+* spring-security: 7.1.1 -> 7.1.3
+* wicket: 10.11.0 -> 10.12.0
+* hibernate: 7.4.12.Final -> 7.4.15.Final
+* jackson: 3.2.3 -> 3.2.4
+* guava: 33.7.2-jre -> 33.8.0-jre
+* postgresql: 42.7.14 -> 42.7.15
+* micrometer: 1.17.1 -> 1.17.3
+* commons-codec: 1.22.1 -> 1.23.0
+* aspectjweaver: 1.9.25.1 -> 1.9.26
+* asm: 9.9.1 -> 9.11.1
 
 
 # 7.9.1 (2026-11-12)
