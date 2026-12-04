@@ -6,7 +6,7 @@
 
 * google-java-format: 1.36.1 -> 2.0.0
 
-# 7.10.0 (TBD)
+# 7.10.0 (2026-12-04)
 
 ## Enhancement
 
