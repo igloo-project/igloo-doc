@@ -1,5 +1,12 @@
 # Releases 7.x
 
+# 7.12.0 (TBD)
+
+## Dependencies
+
+* bootstrap: 5.3.8 -> 5.3.9
+* select2 : 4.1.0 -> 4.2.0
+
 # 7.11.0 (2026-12-07)
 
 ## Dependencies
