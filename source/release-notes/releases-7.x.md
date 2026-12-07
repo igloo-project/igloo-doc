@@ -1,6 +1,6 @@
 # Releases 7.x
 
-# 7.11.0 (TBD)
+# 7.11.0 (2026-12-07)
 
 ## Dependencies
 
